@@ -11,3 +11,6 @@ Analysis files generated from above are available in the results folder.
 - `ClusterAnalysis.csv` - `MMSeqs2` clustering results for unknown contigs
 - `UnknownContigsAssemblyMetadata.csv` - assembly statistics for each unknown contig
 - `FunctionalAnalysis.csv` - InterProScan analysis for predicted open reading frames generated from unknown contigs
+
+### More details:
+For further details about this study, see <insert URL to manuscript location>
