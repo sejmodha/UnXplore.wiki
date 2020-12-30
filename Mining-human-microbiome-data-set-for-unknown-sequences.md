@@ -3,6 +3,8 @@ This framework has been applied to a large data set consisting of 963 metagenomi
 
 A third of all unknown sequences (n=215,985) were shown to contain large predicted open reading frames (at least 100 amino acid long) and a small proportion of these open reading frames contained domain signatures confirming the presence of currently unidentified organisms. Moreover, a comprehensive clustering analysis has led to the identification of unknown sequences that were present across different human biomes (as well as from different samples/studies investigating the same human microbiome) indicating that we have discovered potentially widespread and as yet unclassified novel biological organisms within the human microbiome. Our analyses over the past 18 months, highlight that these dark sequences are being classified at a relatively low rate of 1.64% per month and our framework provides an approach to accelerate the rate by which these dark sequences can be identified and in turn be classified. This reiterates our initial hypothesis that these assembled unknown sequences are indeed of biological origin.
 
+Analysis files generated from above are available in the results folder. 
+
 ### Results and output files:
 **Note**: The first line of each file contains column names that are self-explanatory.  
 - `UnknownContigsBasesResults.csv` - quantification of unknown contigs in each sample
