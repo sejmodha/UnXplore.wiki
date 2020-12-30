@@ -18,6 +18,7 @@ You would require `miniconda` or `anaconda` installed on your machine.
 4. Download the following databases:
     - [BLAST `nt` databases](https://ftp.ncbi.nlm.nih.gov/blast/db/)
     - [BLAST `nr` databases in FASTA format](https://ftp.ncbi.nlm.nih.gov/blast/db/FASTA/) - These FASTA sequences will need to be formatted into `diamond` compatible database. 
+    - `BWA` index of the human genome sequence 
 5. Generate a `config` file in `JSON` format - A sample config file is available in this repository that can be modified to provide the correct `PATH` for all variables included in the config file.
 
 
