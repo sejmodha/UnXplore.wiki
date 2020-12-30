@@ -1,4 +1,3 @@
-### Application
 
 This framework has been applied to a large data set consisting of 963 metagenomic samples from 40 distinct studies that cover 10 different human microbiomes (ranging from gut and fecal, to oral and skin). This has enabled the identification of over half a million sequences that do not bear any sequence similarity to the sequences in the GenBank databases, so-called ‘dark’ sequences. We show that up to 25% of the assembled contigs within a microbiome are ‘dark’, particularly for the relatively unexplored human skin and oral microbiomes. 
 
