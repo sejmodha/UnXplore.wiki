@@ -8,5 +8,5 @@ A third of all unknown sequences (n=215,985) were shown to contain large predict
 
 - `UnknownContigsBasesResults.csv` - quantification of unknown contigs in each sample
 - `ClusterAnalysis.csv` - `MMSeqs2` clustering results for unknown contigs
-- `UnknownContigsAssemblyMetadata.csv` - __de novo__ assembly statistics for each unknown contig
+- `UnknownContigsAssemblyMetadata.csv` - assembly statistics for each unknown contig
 - `FunctionalAnalysis.csv` - InterProScan analysis for predicted open reading frames generated from unknown contigs
