@@ -4,4 +4,4 @@ In this study, we have developed a systematic framework to identify the so-calle
 
 A brief overview of the analyses steps is shown in the figure here:
 
-![Framework](https://github.com/sejmodha/Unknown-Sequences/wiki/Mining-human-microbiome-data-set-for-unknown-sequences)
+![Framework](https://raw.githubusercontent.com/sejmodha/Unknown-Sequences/gh-pages/images/Jan2020_rulegraph_modified_writeup_with_scriptnames.svg)
