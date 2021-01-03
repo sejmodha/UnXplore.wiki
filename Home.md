@@ -18,8 +18,8 @@ This repository can be divided into two major components.
 
 
 # Table of Contents
-1. [Unknown sequence mining framework](# unknown sequence mining framework)
-2. [Framework application](# framework application)
+1. [Unknown sequence mining framework](#unknown-sequence-mining-framework)
+2. [Framework application](# framework-application)
 
 
 ## Unknown sequence mining framework
