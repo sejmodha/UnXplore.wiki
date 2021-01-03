@@ -5,8 +5,8 @@ This repository can be divided into two major components.
 2. [Mining human microbiome data sets](https://github.com/sejmodha/Unknown-Sequences/wiki/Mining-human-microbiome-data-set-for-unknown-sequences)
 
 # Table of Contents
-1. [Unknown sequence mining framework](##Unknown sequence mining framework)
-2. [Framework application](##Framework application)
+1. [Unknown sequence mining framework](# Unknown sequence mining framework)
+2. [Framework application](# Framework application)
 
 
 ## Unknown sequence mining framework
