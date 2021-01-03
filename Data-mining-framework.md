@@ -4,7 +4,7 @@ In this study, we have developed a systematic framework to identify the so-calle
 
 A brief overview of the analyses steps is shown in the figure here:
 
-![Framework](https://raw.githubusercontent.com/sejmodha/Unknown-Sequences/main/images/rulegraph.svg)
+![Framework](https://raw.githubusercontent.com/sejmodha/Unknown-Sequences/main/images/rulegraph.svg?token=ABO74WHFEPYA45UJAIX2KC277LXJC)
 
 ### Installation
 
