@@ -36,7 +36,7 @@ and
         "myenv.yml"
   ```
 
-A sample command to run the pipeline would be:
+A sample command to run the pipeline:
 
 Dry run: `snakemake -j24 --use-conda -s PairedendAnalysis.smk -np`
 
