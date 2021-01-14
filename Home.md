@@ -27,6 +27,22 @@ You would require `miniconda` or `anaconda` installed on your machine.
 5. Generate a `config` file in `JSON` format - A sample config file is available in this repository that can be modified with updated `PATH` for all variables included in the config file.
 6. Select the single-end or paired-end analysis snakemake workflow to run the analysis pipeline.
 
+**Note:** It is possible to install individual software/programs in their independent conda environments. If you have got that setup then you must:
+- Export relevant conda environment in `.yaml` file and make that file available in the same folder as `.smk` file
+and
+- You must also change the following parameter in the `.smk` file for any rules that may use the software to
+  ```
+      conda:
+        "myenv.yml"
+  ```
+
+A sample command to run the pipeline would be:
+
+Dry run: `snakemake -j24 --use-conda -s PairedendAnalysis.smk -np`
+
+Analysis: `snakemake -j24 --use-conda -s PairedendAnalysis.smk`
+
+
 ## Framework application
 
 This framework has been applied to a large data set consisting of 963 metagenomic samples from 40 distinct studies that cover 10 different human microbiomes (ranging from gut and fecal, to oral and skin). This has enabled the identification of over half a million sequences that do not bear any sequence similarity to the sequences in the GenBank databases, so-called ‘dark’ sequences. We show that up to 25% of the assembled contigs within a microbiome are ‘dark’, particularly for the relatively unexplored human skin and oral microbiomes. 
