@@ -59,4 +59,4 @@ Analysis files generated from above are available in the results folder.
 - `FunctionalAnalysis.csv` - InterProScan analysis for predicted open reading frames generated from unknown contigs
 
 ### More details:
-For further details about this study, see <insert URL to manuscript location>
+For further details about this study, see: [Quantifying and cataloguing unknown sequences within human microbiomes](https://doi.org/10.1101/2021.01.22.427751)
